@@ -99,13 +99,13 @@ npm run test
 - CVE-2026-102276 nodejs-nodemon: brace-expansion: Denial of Service via
   stack exhaustion from crafted brace patterns
 
-* Wed Aug 05 2026 tjuhasz <tjuhasz@redhat.com> - 3.1.14-3
+* Sun Aug 23 2026 tjuhasz <tjuhasz@redhat.com> - 3.1.14-3
 - Fix CVE-2026-69152 - brace-expansion
 
-* Tue Jul 21 2026 tjuhasz <tjuhasz@redhat.com> - 3.1.14-2
+* Tue Jul 28 2026 tjuhasz <tjuhasz@redhat.com> - 3.1.14-2
 - Correction to sources for 3.1.14.
 
-* Mon Jul 20 2026 tjuhasz <tjuhasz@redhat.com> - 3.1.14-1
+* Mon Mar 16 2026 tjuhasz <tjuhasz@redhat.com> - 3.1.14-1
 - Update to version 3.1.14
 
 * Mon Sep 08 2025 Jan Staněk <jstanek@redhat.com> - 3.0.3-3
