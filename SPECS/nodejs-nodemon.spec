@@ -12,6 +12,16 @@ License:       MIT
 URL:           https://www.npmjs.com/package/nodemon
 Source0:       %{npm_name}-v%{version}-bundled.tar.gz
 
+# https://github.com/juliangruber/brace-expansion/commit/6735c94873ca570bcdd6a0690033bdd3126379d3
+Patch0:        nodejs-nodemon-3.1.14-CVE-2026-102276.patch
+
+# https://github.com/isaacs/minimatch/commit/77a0f5c4b80bdc641c3c930a1d9edf5ad2db57f8
+Patch1:        nodejs-nodemon-3.1.14-CVE-2026-118764.patch
+
+# https://issues.redhat.com/browse/RHEL-281579
+# https://github.com/juliangruber/brace-expansion/commit/935d78f32f335b2ff76578e5c5e877d31ae9888c
+Patch2:        nodejs-nodemon-3.1.14-CVE-2026-102278.patch
+
 BuildRequires: nodejs-devel
 BuildRequires: nodejs-packaging
 BuildRequires: npm
