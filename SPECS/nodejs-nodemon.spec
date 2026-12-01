@@ -22,16 +22,7 @@ License:       MIT
 URL:           https://www.npmjs.com/package/nodemon
 Source0:       %{npm_name}-v%{version}-bundled.tar.gz
 
-Patch0:        0001-deps-glob-parent-Resolve-ReDoS-vulnerability-from-CV.patch
-# https://github.com/juliangruber/brace-expansion/commit/6735c94873ca570bcdd6a0690033bdd3126379d3
-Patch1:        nodejs-nodemon-3.1.14-CVE-2026-102276.patch
-
-# https://github.com/isaacs/minimatch/commit/77a0f5c4b80bdc641c3c930a1d9edf5ad2db57f8
-Patch2:        nodejs-nodemon-3.1.14-CVE-2026-118764.patch
-
-# https://issues.redhat.com/browse/RHEL-281579
-# https://github.com/juliangruber/brace-expansion/commit/935d78f32f335b2ff76578e5c5e877d31ae9888c
-Patch3:        nodejs-nodemon-3.1.14-CVE-2026-102278.patch
+Patch1:        0001-deps-glob-parent-Resolve-ReDoS-vulnerability-from-CV.patch
 
 BuildRequires: nodejs-devel
 BuildRequires: nodejs-packaging
@@ -83,15 +74,10 @@ npm run test
 %{_bindir}/nodemon
 
 %changelog
-* Mon Nov 2 2026 Tomas Juhasz <tjuhasz@redhat.com> - 3.1.14-3
-  Patches for brace-expansions and minimatch
-  Fixes: CVE-2026-102278 CVE-2026-102276 CVE-2026-118764
-  Resolves: RHEL-296560 RHEL-282236 RHEL-281705
-
 * Mon Mar 2 2026 Tomas Juhasz <tjuhasz@redhat.com> - 3.1.14-1
 - Rebase to 3.1.14
 - Change %autosetup to setup to comply with new source pathing.
-- Resolves: RHEL-208677
+- Resolves: RHEL-153975 RHEL-153974
 
 * Wed Aug 23 2023 Zuzana Svetlikova <zsvetlik@redhat.com> - 3.0.1-1
 - Rebase to 3.0.1
